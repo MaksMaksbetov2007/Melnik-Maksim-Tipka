@@ -1,0 +1,12 @@
+{
+  "name": "practice-12",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file=.env src/server.js",
+    "check:queries": "node --test checks/query-builders.test.js checks/store.test.js",
+    "check:db": "node --env-file=.env --test checks/database.test.js",
+    "test": "node --test --test-concurrency=1 checks/*.test.js"
+  },
+  "dependencies": { "express": "5.1.0", "pg": "^8.16.0" }
+}
